@@ -1,0 +1,7 @@
+{
+  "name": "健身教练会员管理",
+  "description": "Mobile-first fitness coaching management system covering members, training records, finance, and report sharing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
